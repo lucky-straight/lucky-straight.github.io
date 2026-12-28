@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Page not found</title>
 <script>
-  var moved = { "/SIR-Agent": "/SIRAgent", "/Meta-Reasoning": "/MetaReasoning" };
+  var moved = { "/SIR-Agent": "/sir-agent", "/SIRAgent": "/sir-agent", "/Meta-Reasoning": "/meta-reasoning", "/MetaReasoning": "/meta-reasoning" };
   for (var oldPath in moved) {
     if (location.pathname === oldPath || location.pathname.indexOf(oldPath + "/") === 0) {
       location.replace(moved[oldPath] + location.pathname.slice(oldPath.length) + location.search + location.hash);
@@ -13,6 +13,6 @@
 </script>
 </head>
 <body>
-<p>Page not found. You can find my projects on <a href="https://github.com/tictacguy">GitHub</a>.</p>
+<p>Page not found. You can find my projects on <a href="https://github.com/lucky-straight">GitHub</a>.</p>
 </body>
 </html>
